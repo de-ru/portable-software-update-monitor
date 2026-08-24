@@ -1,1 +1,41 @@
+name: ソフトを追加
 
+on:
+  workflow_dispatch:
+    inputs:
+      software_name:
+        description: ソフト名
+        required: true
+      release_url:
+        description: GitHub Releases URL
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: ソフトを登録
+        run: python scripts/add_software.py "$NAME" "$URL"
+        env:
+          NAME: ${{ inputs.software_name }}
+          URL: ${{ inputs.release_url }}
+
+      - name: 登録内容を保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add software.json
+          git commit -m "Add software"
+          git push
