@@ -1,5 +1,9 @@
 [
   {
+    "name": "IPTVNator",
+    "url": "https://github.com/4gray/iptvnator/releases"
+  },
+  {
     "name": "MPC-BE",
     "url": "https://github.com/Aleksoid1978/MPC-BE/releases"
   }
