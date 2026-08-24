@@ -6,5 +6,25 @@
   {
     "name": "MPC-BE",
     "url": "https://github.com/Aleksoid1978/MPC-BE/releases"
+  },
+  {
+    "name": "MPC Video Renderer",
+    "url": "https://github.com/Aleksoid1978/VideoRenderer/releases"
+  },
+  {
+    "name": "NeeView",
+    "url": "https://github.com/neelabo/NeeView/releases"
+  },
+  {
+    "name": "Paint.NET",
+    "url": "https://github.com/paintdotnet/release/releases"
+  },
+  {
+    "name": "Amatsukaze",
+    "url": "https://github.com/rigaya/Amatsukaze/releases"
+  },
+  {
+    "name": "NVEnc",
+    "url": "https://github.com/rigaya/NVEnc/releases"
   }
 ]
